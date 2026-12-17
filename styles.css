@@ -54,7 +54,10 @@ input[type="date"] {
     box-sizing: border-box;
 }
 
-fieldset { border: 2px solid #A14646; border-radius: 0.5rem; }
+fieldset { 
+    border: 2px solid #A14646; 
+    border-radius: 0.5rem; 
+}
 
 fieldset label {
     display: inline-flex;
@@ -89,4 +92,52 @@ button {
 
 footer{
     text-align: center;
+}
+
+/* Volunteer Hours Tracker - Stage 2: log table and summary */
+#log-section {
+     max-width: 48rem; 
+     margin: 2rem auto 0; 
+}
+
+#summary { 
+    font-size: 1.25rem; 
+    color: #3b1414; 
+}
+
+.table-wrapper { 
+    overflow-x: auto; 
+}
+
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    color: #3b1414; 
+}
+
+caption { 
+    text-align: left; 
+    font-size: 0.875rem; 
+    line-height: 1.4; 
+    padding: 0.25rem 0; }
+
+th, td { 
+    padding: 0.5rem; 
+    border: 1px solid #A14646; 
+    text-align: left; }
+
+thead th { 
+    background-color: #A14646; 
+    color: #ffffff; 
+}
+
+.empty-row td { 
+    text-align: center; 
+    font-style: italic; 
+}
+
+.delete-btn { 
+    min-height: 44px; 
+    min-width: 44px; 
+    padding: 0 1rem; 
 }
